@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&text=Fahamida%20Amin%20Tonni&fontSize=45&fontAlign=50&fontAlignY=40&desc=Computer%20Science%20%26%20Engineering%20Student&descAlign=50&descAlignY=60)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:667eea,100:764ba2&section=header&text=Fahamida%20Amin%20Tonni&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20and%20Engineering%20Student&descSize=18&descAlignY=55" />
 
 </div>
 
@@ -8,7 +8,7 @@
 
 # Hi, I'm Fahamida Amin Tonni 👋
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Computer+Science+%26+Engineering+Student;Web+Development+Enthusiast;Machine+Learning+Learner;NLP+and+Technology+Explorer;Always+Learning+New+Things)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Computer+Science+and+Engineering+Student;Web+Development+Enthusiast;Machine+Learning+Learner;NLP+and+Technology+Explorer;Always+Learning+New+Things" alt="Typing SVG" />
 
 </div>
 
@@ -58,24 +58,32 @@ I enjoy learning new technologies, working in teams, and building practical proj
 
 ### Core Skills
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Communication-Excellent-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Teamwork-Excellent-green?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Responsibility-Excellent-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Organization-Strong-purple?style=for-the-badge" />
-</p>
+<div align="center">
+
+<img src="https://img.shields.io/badge/Communication-Excellent-blue?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Teamwork-Excellent-green?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Responsibility-Excellent-orange?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Organization-Strong-purple?style=for-the-badge" />
+
+</div>
 
 ### Technical Skills
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,php,react,nodejs,express,mongodb,mysql,git,github" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Machine%20Learning-Learning-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/NLP-Text%20Processing-blueviolet?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/XAMPP-Development-orange?style=for-the-badge" />
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,php,react,nodejs,express,mongodb,mysql,git,github" />
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Machine%20Learning-Learning-brightgreen?style=for-the-badge" />
+<img src="https://img.shields.io/badge/NLP-Text%20Processing-blueviolet?style=for-the-badge" />
+<img src="https://img.shields.io/badge/XAMPP-Development-orange?style=for-the-badge" />
+
+</div>
 
 ---
 
@@ -173,26 +181,32 @@ Participated in:
 
 ## Languages
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Bangla-Fluent-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/English-Good-blue?style=for-the-badge" />
-</p>
+<div align="center">
+
+<img src="https://img.shields.io/badge/Bangla-Fluent-success?style=for-the-badge" />
+<img src="https://img.shields.io/badge/English-Good-blue?style=for-the-badge" />
+
+</div>
 
 ---
 
 ## Connect With Me
 
-<p align="center">
-  <a href="mailto:famidaamintonni@gmail.com">
-    <img src="https://img.shields.io/badge/Email-famidaamintonni%40gmail.com-red?style=for-the-badge&logo=gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/fahamida-amin-tonni-890685393">
-    <img src="https://img.shields.io/badge/LinkedIn-Fahamida%20Amin%20Tonni-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/FahamidaTonni">
-    <img src="https://img.shields.io/badge/GitHub-FahamidaTonni-black?style=for-the-badge&logo=github" />
-  </a>
-</p>
+<div align="center">
+
+<a href="mailto:famidaamintonni@gmail.com">
+  <img src="https://img.shields.io/badge/Email-famidaamintonni%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/fahamida-amin-tonni-890685393">
+  <img src="https://img.shields.io/badge/LinkedIn-Fahamida%20Amin%20Tonni-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/FahamidaTonni">
+  <img src="https://img.shields.io/badge/GitHub-FahamidaTonni-black?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
@@ -200,11 +214,15 @@ Participated in:
 
 <div align="center">
 
-![Fahamida's GitHub Stats](https://github-readme-stats.vercel.app/api?username=FahamidaTonni&show_icons=true&theme=tokyonight)
+<img src="https://github-readme-stats.vercel.app/api?username=FahamidaTonni&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=FahamidaTonni&layout=compact&theme=tokyonight)
+<br><br>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=FahamidaTonni&theme=tokyonight&hide_border=false)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FahamidaTonni&layout=compact&theme=tokyonight" alt="Top Languages" />
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=FahamidaTonni&theme=tokyonight" alt="GitHub Streak" />
 
 </div>
 
@@ -214,7 +232,7 @@ Participated in:
 
 <div align="center">
 
-![Fahamida's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=FahamidaTonni&theme=tokyo-night)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=FahamidaTonni&theme=tokyo-night" alt="Activity Graph" />
 
 </div>
 
@@ -224,12 +242,12 @@ Participated in:
 
 ## Thank You for Visiting My Profile
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Thanks+for+visiting+my+GitHub+profile;I+am+always+open+to+learning+and+collaboration;Let's+build+something+meaningful+together)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Thanks+for+visiting+my+GitHub+profile;I+am+always+open+to+learning+and+collaboration;Let's+build+something+meaningful+together" alt="Thank You Typing SVG" />
 
 </div>
 
 <div align="center">
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&section=footer)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:667eea,100:764ba2&section=footer" />
 
 </div>
